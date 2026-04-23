@@ -1,0 +1,95 @@
+.hide-scrollbar::-webkit-scrollbar { 
+  display: none; 
+}
+.hide-scrollbar { 
+  -ms-overflow-style: none; 
+  scrollbar-width: none; 
+}
+
+@media print {
+  body { 
+    background: white; 
+    margin: 0; 
+    padding: 0; 
+  }
+  @page { 
+    margin: 0.5cm; 
+  }
+  #sidebar { 
+    display: none !important; 
+  }
+  #preview-container { 
+    padding: 0 !important; 
+    background: white !important; 
+  }
+  #resume-page { 
+    box-shadow: none !important; 
+    max-width: none !important; 
+    padding: 0 !important; 
+    border: none !important; 
+    margin: 0 !important; 
+  }
+}
+/* --- STRICT SEPARATION: RESUME PREVIEW STYLES --- */
+
+.resume-preview-container {
+  font-family: sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #000;
+}
+
+/* Base Elements */
+.resume-section { margin-bottom: 20px; }
+.section-title {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-bottom: 2px solid #000;
+  padding-bottom: 2px;
+  margin-bottom: 10px;
+}
+.item-header { display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 2px; }
+.item-subtext { display: flex; justify-content: space-between; margin-bottom: 4px; }
+.item-subtext span:first-child { font-style: italic; }
+.bullet-list { list-style-type: disc; margin-left: 20px; text-align: justify; }
+.bullet-list li { margin-bottom: 2px; padding-left: 4px; }
+
+/* Template 1 Specifics (Classic) */
+.tpl-1 .resume-header {
+  border-bottom: 2px solid #000;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+.tpl-1 .header-top-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  margin-bottom: 8px;
+}
+.tpl-1 .header-phone { text-align: left; font-weight: 500; }
+.tpl-1 .header-name {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  padding: 0 15px;
+  margin: 0;
+}
+.tpl-1 .header-location { text-align: right; font-weight: 500; }
+.tpl-1 .header-links { display: flex; justify-content: center; gap: 12px; font-size: 13px; font-weight: 600; }
+
+/* Template 2 Specifics (Modern IT) */
+.tpl-2 { font-size: 13px; }
+.tpl-2 .section-title {
+  color: #002060;
+  border-bottom-width: 1.5px;
+}
+.tpl-2 .resume-header { text-align: center; margin-bottom: 24px; position: relative; }
+.tpl-2 .header-name { color: #002060; font-size: 28px; font-weight: bold; margin: 0 0 4px 0; }
+.tpl-2 .header-title { margin: 0 0 8px 0; font-size: 14px; }
+.tpl-2 .header-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; font-weight: bold; }
+.tpl-2 .theme-text { color: #002060; }
+.tpl-2 .item-header { color: #002060; }
